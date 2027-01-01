@@ -1,0 +1,330 @@
+{
+  "note": "SAMPLE DATA. Selat Parts Trading and every customer here are made up.",
+  "company": "Selat Parts Trading (fictional)",
+  "items": [
+    {
+      "id": "W01",
+      "channel": "mail",
+      "customer": "Tan Brothers Hardware",
+      "topic": "delivery-window",
+      "text": "Hi, please don't send our orders on Mondays. Can you deliver on Tuesday or Thursday mornings only?",
+      "resolution": "Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W02",
+      "channel": "mail",
+      "customer": "Lim Seng Metalworks",
+      "topic": "damaged-claim",
+      "text": "Two boxes of hinges arrived dented yesterday. How do we claim for damaged goods?",
+      "resolution": "Damaged goods claim for Lim Seng Metalworks: raise within 7 days of delivery with a photo; warehouse checks the photo before a replacement is sent.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W03",
+      "channel": "mail",
+      "customer": "Kedai Perkakas Jaya",
+      "topic": "po-reference",
+      "text": "Your last invoice had no PO number and our accounts team rejected it.",
+      "resolution": "Invoice rule for Kedai Perkakas Jaya: every invoice must quote their purchase order number; check the PO before the invoice goes out.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W04",
+      "channel": "mail",
+      "customer": "Beng Huat Engineering",
+      "topic": "tail-lift",
+      "text": "Our site has no forklift. The last pallet was left on the lorry.",
+      "resolution": "Delivery rule for Beng Huat Engineering: the site has no forklift, so pallet deliveries must go on a tail-lift lorry.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W05",
+      "channel": "mail",
+      "customer": "Sri Mutiara Builders",
+      "topic": "quote-validity",
+      "text": "Is the quotation you sent last month still valid?",
+      "resolution": "Quotation rule for Sri Mutiara Builders: quotations are valid for 14 days; after that, re-quote before confirming.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W06",
+      "channel": "mail",
+      "customer": "Chong Electrical Supply",
+      "topic": "credit-note",
+      "text": "We returned the wrong cable drums last week. When will the credit note come?",
+      "resolution": "Credit note for Chong Electrical Supply: issue only after the warehouse confirms the returned goods are received.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W07",
+      "channel": "mail",
+      "customer": "Perabot Maju",
+      "topic": "partial-delivery",
+      "text": "You only sent 6 of the 10 cabinets. What happens to the rest?",
+      "resolution": "Partial delivery for Perabot Maju: the customer accepts partial delivery; send the balance the following week and note it on the delivery order.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W08",
+      "channel": "mail",
+      "customer": "Northgate Fabrication",
+      "topic": "pallet-return",
+      "text": "Can your driver take back the empty pallets?",
+      "resolution": "Pallet return for Northgate Fabrication: empty pallets are collected by the driver on the next delivery.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W09",
+      "channel": "mail",
+      "customer": "Harmoni Hardware",
+      "topic": "after-hours",
+      "text": "Please don't deliver after 5pm, our store is closed.",
+      "resolution": "Delivery rule for Harmoni Hardware: no deliveries after 5pm.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W10",
+      "channel": "mail",
+      "customer": "Everwin Tools",
+      "topic": "substitute-sku",
+      "text": "You swapped the drill bits for another brand without asking us.",
+      "resolution": "Substitution rule for Everwin Tools: never substitute another SKU or brand without the customer's written OK.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W11",
+      "channel": "mail",
+      "customer": "Tanjung Auto Parts",
+      "topic": "stock-hold",
+      "text": "Can you hold the brake pads we confirmed until Friday?",
+      "resolution": "Stock hold for Tanjung Auto Parts: stock for a confirmed order is held for 3 working days, then released.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W12",
+      "channel": "mail",
+      "customer": "Guan Seng Trading",
+      "topic": "invoice-email",
+      "text": "Please send invoices to our accounts mailbox, not to the buyer.",
+      "resolution": "Invoice rule for Guan Seng Trading: send invoices to their accounts mailbox, not to the buyer.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W13",
+      "channel": "task",
+      "customer": "Tan Brothers Hardware",
+      "topic": "delivery-window",
+      "text": "Plan next week's delivery run for Tan Brothers Hardware.",
+      "resolution": "Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W14",
+      "channel": "task",
+      "customer": "Beng Huat Engineering",
+      "topic": "tail-lift",
+      "text": "Assign a lorry for the Beng Huat Engineering pallet order.",
+      "resolution": "Delivery rule for Beng Huat Engineering: the site has no forklift, so pallet deliveries must go on a tail-lift lorry.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W15",
+      "channel": "task",
+      "customer": "Perabot Maju",
+      "topic": "partial-delivery",
+      "text": "Schedule the remaining cabinets for Perabot Maju.",
+      "resolution": "Partial delivery for Perabot Maju: the customer accepts partial delivery; send the balance the following week and note it on the delivery order.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W16",
+      "channel": "task",
+      "customer": "Northgate Fabrication",
+      "topic": "pallet-return",
+      "text": "Driver asks whether to pick up empty pallets at Northgate Fabrication.",
+      "resolution": "Pallet return for Northgate Fabrication: empty pallets are collected by the driver on the next delivery.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W17",
+      "channel": "task",
+      "customer": "Harmoni Hardware",
+      "topic": "after-hours",
+      "text": "Harmoni Hardware order is ready at 4:30pm. Send today or tomorrow?",
+      "resolution": "Delivery rule for Harmoni Hardware: no deliveries after 5pm.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W18",
+      "channel": "task",
+      "customer": "Tanjung Auto Parts",
+      "topic": "stock-hold",
+      "text": "Tanjung Auto Parts confirmed order is still not collected after 4 days. Release the stock?",
+      "resolution": "Stock hold for Tanjung Auto Parts: stock for a confirmed order is held for 3 working days, then released.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W19",
+      "channel": "task",
+      "customer": "Everwin Tools",
+      "topic": "substitute-sku",
+      "text": "Drill bits for Everwin Tools are out of stock. Pick a replacement?",
+      "resolution": "Substitution rule for Everwin Tools: never substitute another SKU or brand without the customer's written OK.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W20",
+      "channel": "task",
+      "customer": "Lim Seng Metalworks",
+      "topic": "damaged-claim",
+      "text": "Lim Seng Metalworks reports dented hinge boxes again. Open a claim?",
+      "resolution": "Damaged goods claim for Lim Seng Metalworks: raise within 7 days of delivery with a photo; warehouse checks the photo before a replacement is sent.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W21",
+      "channel": "task",
+      "customer": "Kedai Perkakas Jaya",
+      "topic": "po-reference",
+      "text": "Prepare the invoice for Kedai Perkakas Jaya order 4471.",
+      "resolution": "Invoice rule for Kedai Perkakas Jaya: every invoice must quote their purchase order number; check the PO before the invoice goes out.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W22",
+      "channel": "task",
+      "customer": "Sinaran Hardware",
+      "topic": "warehouse-bay",
+      "text": "Move the Sinaran Hardware order to the dispatch bay. Which bay?",
+      "resolution": "Dispatch rule for Sinaran Hardware: stage their orders in bay B3 near the side gate.",
+      "human_decision": "reject"
+    },
+    {
+      "id": "W23",
+      "channel": "meeting",
+      "customer": "Tan Brothers Hardware",
+      "topic": "delivery-window",
+      "text": "Weekly ops meeting: Tan Brothers Hardware complained the driver came on a Monday again.",
+      "resolution": "Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W24",
+      "channel": "meeting",
+      "customer": "Chong Electrical Supply",
+      "topic": "credit-note",
+      "text": "Accounts meeting: Chong Electrical Supply asked about the credit note for returned cable drums.",
+      "resolution": "Credit note for Chong Electrical Supply: issue only after the warehouse confirms the returned goods are received.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W25",
+      "channel": "meeting",
+      "customer": "Sri Mutiara Builders",
+      "topic": "quote-validity",
+      "text": "Sales meeting: Sri Mutiara Builders wants to accept an old quotation.",
+      "resolution": "Quotation rule for Sri Mutiara Builders: quotations are valid for 14 days; after that, re-quote before confirming.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W26",
+      "channel": "meeting",
+      "customer": "Guan Seng Trading",
+      "topic": "invoice-email",
+      "text": "Accounts meeting: Guan Seng Trading says invoices went to the buyer again.",
+      "resolution": "Invoice rule for Guan Seng Trading: send invoices to their accounts mailbox, not to the buyer.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W27",
+      "channel": "meeting",
+      "customer": "Beng Huat Engineering",
+      "topic": "tail-lift",
+      "text": "Ops meeting: Beng Huat Engineering pallet delivery failed because there was no forklift.",
+      "resolution": "Delivery rule for Beng Huat Engineering: the site has no forklift, so pallet deliveries must go on a tail-lift lorry.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W28",
+      "channel": "meeting",
+      "customer": "Harmoni Hardware",
+      "topic": "after-hours",
+      "text": "Ops meeting: Harmoni Hardware delivery arrived at 5:40pm and the store was closed.",
+      "resolution": "Delivery rule for Harmoni Hardware: no deliveries after 5pm.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W29",
+      "channel": "meeting",
+      "customer": "Perabot Maju",
+      "topic": "partial-delivery",
+      "text": "Customer meeting: Perabot Maju asked when the rest of the cabinets will arrive.",
+      "resolution": "Partial delivery for Perabot Maju: the customer accepts partial delivery; send the balance the following week and note it on the delivery order.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W30",
+      "channel": "meeting",
+      "customer": "Everwin Tools",
+      "topic": "substitute-sku",
+      "text": "Sales meeting: Everwin Tools unhappy about a brand swap on drill bits.",
+      "resolution": "Substitution rule for Everwin Tools: never substitute another SKU or brand without the customer's written OK.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W31",
+      "channel": "meeting",
+      "customer": "Lim Seng Metalworks",
+      "topic": "damaged-claim",
+      "text": "Ops meeting: Lim Seng Metalworks damaged goods claim came in without a photo.",
+      "resolution": "Damaged goods claim for Lim Seng Metalworks: raise within 7 days of delivery with a photo; warehouse checks the photo before a replacement is sent.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W32",
+      "channel": "meeting",
+      "customer": "Northgate Fabrication",
+      "topic": "pallet-return",
+      "text": "Ops meeting: empty pallets piling up at Northgate Fabrication.",
+      "resolution": "Pallet return for Northgate Fabrication: empty pallets are collected by the driver on the next delivery.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W33",
+      "channel": "meeting",
+      "customer": "Kedai Perkakas Jaya",
+      "topic": "po-reference",
+      "text": "Accounts meeting: Kedai Perkakas Jaya rejected another invoice without a PO number.",
+      "resolution": "Invoice rule for Kedai Perkakas Jaya: every invoice must quote their purchase order number; check the PO before the invoice goes out.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W34",
+      "channel": "meeting",
+      "customer": "Tanjung Auto Parts",
+      "topic": "stock-hold",
+      "text": "Ops meeting: should we keep holding the Tanjung Auto Parts brake pads?",
+      "resolution": "Stock hold for Tanjung Auto Parts: stock for a confirmed order is held for 3 working days, then released.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W35",
+      "channel": "task",
+      "customer": "Tan Brothers Hardware",
+      "topic": "delivery-window",
+      "text": "Book the Tan Brothers Hardware delivery for next Monday?",
+      "resolution": "Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.",
+      "human_decision": "approve"
+    },
+    {
+      "id": "W36",
+      "channel": "mail",
+      "customer": "Harmoni Hardware",
+      "topic": "after-hours",
+      "text": "Our evening delivery came late again after closing. Please check.",
+      "resolution": "Delivery rule for Harmoni Hardware: no deliveries after 5pm.",
+      "human_decision": "approve"
+    }
+  ]
+}

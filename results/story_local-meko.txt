@@ -1,0 +1,33 @@
+Context layer: Meko (local open-source, real Meko engine)
+
+W01 [mail] crew:inbox: Hi, please don't send our orders on Mondays. Can you deliver on Tuesday or Thursday mornings only?
+   1. Inbox helper reads the mail item
+   2. search shared memory and knowledge in Meko (context_search)
+   3. check the company policy
+   4. look up the customer record
+   5. draft the fix
+   6. ask a person to approve the fix
+   7. save the approved fix to shared memory (memory_add)
+   -> solved: Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.
+
+W13 [task] crew:operations: Plan next week's delivery run for Tan Brothers Hardware.
+   1. Operations helper reads the task item
+   2. search shared memory and knowledge in Meko (context_search)
+   3. reuse the approved fix saved earlier by crew:inbox
+   -> reused: Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.
+   -> reused a fix written by crew:inbox, found in memory
+
+W23 [meeting] crew:meetings: Weekly ops meeting: Tan Brothers Hardware complained the driver came on a Monday again.
+   1. Meetings helper reads the meeting item
+   2. search shared memory and knowledge in Meko (context_search)
+   3. reuse the approved fix saved earlier by crew:inbox
+   -> reused: Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.
+   -> reused a fix written by crew:inbox, found in memory
+
+W35 [task] crew:operations: Book the Tan Brothers Hardware delivery for next Monday?
+   1. Operations helper reads the task item
+   2. search shared memory and knowledge in Meko (context_search)
+   3. reuse the approved fix saved earlier by crew:inbox
+   -> reused: Approved decision for Tan Brothers Hardware: deliver only on Tuesday and Thursday mornings, and book the slot before confirming the order.
+   -> reused a fix written by crew:inbox, found in memory
+
